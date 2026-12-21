@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Inventory Management System MERN CRUD App
 
 A simple MERN project that lets the user insert, update, delete & get products from the MongoDB.
@@ -40,3 +41,7 @@ A simple MERN project that lets the user insert, update, delete & get products f
 ### 4. DELETE (Deleting a product)
    ![image](https://github.com/mhy20401/Inventory-Management-System-MERN-CRUD-Project/assets/99351091/d846ff43-6abd-4baa-9ed6-df736f2d411e)
    ![image](https://github.com/mhy20401/Inventory-Management-System-MERN-CRUD-Project/assets/99351091/cc6368bd-f391-4d6b-b814-c931d48a0878)
+=======
+# Inventory-Management-System-MERN
+MERN Stack Inventory Management System
+>>>>>>> 641acc4234abe7d12eba84a763a25ac22d429fc0
