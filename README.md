@@ -42,6 +42,47 @@ A simple MERN project that lets the user insert, update, delete & get products f
    ![image](https://github.com/mhy20401/Inventory-Management-System-MERN-CRUD-Project/assets/99351091/d846ff43-6abd-4baa-9ed6-df736f2d411e)
    ![image](https://github.com/mhy20401/Inventory-Management-System-MERN-CRUD-Project/assets/99351091/cc6368bd-f391-4d6b-b814-c931d48a0878)
 =======
+
+
+
+
 # Inventory-Management-System-MERN
 MERN Stack Inventory Management System
->>>>>>> 641acc4234abe7d12eba84a763a25ac22d429fc0
+## AI Development Experience – Code0
+
+During the development of this Inventory Management System, Code0 was used as an AI-assisted development tool to understand the codebase, improve implementation and support debugging.
+
+### Development Activities Using Code0
+
+**1. Project Architecture Analysis**
+- Used Code0 to understand the existing MERN project structure.
+- Analyzed the relationship between frontend, backend and database components.
+- Independently verified the folder structure and source files.
+
+**2. Backend API Development**
+- Used Code0 to review Express.js routes and API implementation.
+- Explored CRUD operations for product management.
+- Independently verified API functionality using Postman.
+
+**3. MongoDB Integration**
+- Used Code0 to understand MongoDB connection and Mongoose models.
+- Reviewed product schema and database operations.
+- Independently verified database records.
+
+**4. Debugging and Error Handling**
+- Used Code0 to assist in identifying potential backend and frontend issues.
+- Reviewed suggested fixes before applying changes.
+- Tested the affected functionality after modifications.
+
+**5. Code Review and Improvement**
+- Used Code0 to review code readability and project organization.
+- Evaluated suggestions for improving maintainability.
+- Manually reviewed the final implementation.
+
+### Independent Verification
+
+All AI-assisted suggestions were reviewed before implementation. Application functionality and API responses were independently verified to ensure correctness.
+
+### Code0 Documentation
+
+Official documentation: https://www.frigga.cloud/docs/code0
